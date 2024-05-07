@@ -96,8 +96,208 @@ let pattern = /\w+/; // matches one or more word characters
 
 In JavaScript, regular expressions are represented as instances of the RegExp class. You can use them to search and match patterns in strings.
 ## What are the three String functions in JS? <a name="section-3"></a>
+JavaScript provides a range of built-in functions for working with strings, making it easier to manipulate and process text data. Here are three essential string functions you should know:
+
+### `toUpperCase()`: Converting Strings to Uppercase
+
+The `toUpperCase()` function converts a string to uppercase letters. This is useful when you need to ensure that strings are consistently formatted as uppercase or when working with text data that requires specific casing.
+
+```
+let phrase = "hello";
+console.log(phrase.toUpperCase()); // HELLO
+```
+
+### `toLowerCase()`: Converting Strings to Lowercase
+
+The `toLowerCase()` function converts a string to lowercase letters. This is useful when you need to ensure that strings are consistently formatted as lowercase or when working with text data that requires specific casing.
+
+```
+let phrase = "HELLO";
+console.log(phrase.toLowerCase()); // hello
+```
+
+### `trim()`: Removing Whitespace Characters
+
+The `trim()` function removes whitespace characters (spaces, tabs, line breaks) from the beginning and end of a string. This is useful when you need to clean up text data or remove unnecessary whitespace.
+
+```
+let phrase = "   Hello World!    ";
+console.log(phrase.trim()); // Hello World!
+```
+
+These three functions are just a few examples of the many built-in string methods available in JavaScript. By mastering these essential functions, you'll be better equipped to work with strings and text data in your applications.
 ## What is a conditional? <a name="section-4"></a>
+Conditional statements are used to execute different blocks of code based on certain conditions. In JavaScript, you can use if-else statements, switch statements, and ternary operators to achieve this.
+
+### If-Else Statement
+
+The if-else statement is used to execute different blocks of code based on a condition. The syntax is as follows:
+```
+if (condition) {
+  // code to be executed if condition is true
+} else {
+  // code to be executed if condition is false
+}
+```
+In the example below, we have a variable `isAdmin` set to `true`. We use an if-else statement to check if `isAdmin` is `true`. If it is, we log "You are an admin!" to the console. Otherwise, we log "You are not an admin.".
+
+```
+let isAdmin = true;
+if (isAdmin) {
+  console.log("You are an admin!");
+} else {
+  console.log("You are not an admin.");
+}
+```
+### Switch Statement
+
+The switch statement is used to execute different blocks of code based on the value of a variable or expression. The syntax is as follows:
+```
+switch (expression) {
+  case value1:
+    // code to be executed if expression equals value1
+    break;
+  case value2:
+    // code to be executed if expression equals value2
+    break;
+  default:
+    // code to be executed if none of the above cases match
+}
+```
+In a switch statement, you specify an `expression` and multiple `case` values. The code inside each `case` block will be executed if the `expression` matches that `case` value.
+
+For example, let's say we have a variable `dayOfWeek` with possible values "Monday", "Tuesday", or "Wednesday". We can use a switch statement to execute different blocks of code based on the value of `dayOfWeek`.
+
+```
+let dayOfWeek = "Tuesday";
+switch (dayOfWeek) {
+  case "Monday":
+    console.log("Today is Monday");
+    break;
+  case "Tuesday":
+    console.log("Today is Tuesday");
+    break;
+  case "Wednesday":
+    console.log("Today is Wednesday");
+    break;
+  default:
+    console.log("Unknown day of the week");
+}
+```
+In this example, if `dayOfWeek` equals "Tuesday", we'll log "Today is Tuesday" to the console. If it's any other value, we'll log "Unknown day of the week".
 ## What is a ternary operator? <a name="section-5"></a>
+The ternary operator is a shorthand way to write if-else statements. It takes three operands and returns one of them based on a condition.
+
+```
+let isAdmin = true;
+let message = isAdmin ? "You are an admin!" : "You are not an admin.";
+console.log(message); // You are an admin!
+```
+
+### Conditional Statements with Loops
+
+Conditional statements can also be used in combination with loops to iterate over arrays or objects. For example, let's say we have an array of numbers and we want to find the first even number.
+
+```
+let numbers = [1, 3, 5, 2, 4];
+for (let i = 0; i < numbers.length; i++) {
+  if (numbers[i] % 2 === 0) {
+    console.log(`The first even number is ${numbers[i]}`);
+    break;
+  }
+}
+```
+
+In this example, we use a for loop to iterate over the `numbers` array. We use an if statement inside the loop to check if each number is even (i.e., divisible by 2). If it is, we log the first even number and exit the loop using the `break` statement.
+
+
 ## What is the difference between a function declaration and a function expression? <a name="section-6"></a>
+In JavaScript, there are two ways to define functions: function declarations and function expressions.
+
+### Function Declaration
+
+A function declaration is a statement that defines a function. It starts with the `function` keyword, followed by the name of the function, and then the parameter list in parentheses. The syntax for a function declaration looks like this:
+```javascript
+function functionName(parameters) {
+  // code to be executed
+}
+```
+Here's an example:
+```javascript
+function greet(name) {
+  console.log(`Hello, ${name}!`);
+}
+greet("John"); // Hello, John!
+```
+In this example, we declare a function called `greet` that takes one parameter, `name`. When we call the function with the argument `"John"`, it logs a greeting message to the console.
+
+Function declarations are hoisted to the top of their scope, which means they can be accessed before they're defined. This is because the JavaScript engine processes function declarations first, even if they appear later in the code.
+
+### Function Expression
+
+A function expression is an expression that defines a function. It starts with the `function` keyword, followed by the name of the function (if desired), and then the parameter list in parentheses. The syntax for a function expression looks like this:
+```javascript
+let functionName = function(parameters) {
+  // code to be executed
+};
+```
+Here's an example:
+```javascript
+let greet = function(name) {
+  console.log(`Hello, ${name}!`);
+};
+greet("Jane"); // Hello, Jane!
+```
+In this example, we define a function called `greet` using a function expression. When we call the function with the argument `"Jane"`, it logs a greeting message to the console.
+
+Function expressions are not hoisted like function declarations are. Instead, they're evaluated when they're assigned to a variable or used in an expression.
+
+### The Difference Between Function Declaration and Function Expression
+
+So what's the difference between function declaration and function expression? Well, here are some key differences:
+
+* **Scope**: Function declarations are hoisted to the top of their scope, while function expressions are not.
+* **Name**: Function declarations can be given a name, while function expressions cannot (unless you assign the returned function to a variable).
+* **Return value**: Function expressions return a value, while function declarations do not.
 ## What is the "this" keyword in JS? <a name="section-7"></a>
+The `this` keyword is used to refer to the current object or scope. In JavaScript, `this` can be ambiguous, especially when working with objects and functions.
+
+```javascript
+let person = {
+  name: "John",
+  greet: function () {
+    console.log(`Hello, my name is ${this.name}!`);
+  }
+};
+person.greet(); // Hello, my name is John!
+```
+
+### Understanding `this` in Different Contexts
+
+The value of `this` can change depending on the context in which it is used. Here are some common scenarios:
+
+1. **Method Invocation**: When a method is called on an object, `this` refers to the object itself, as shown in the example above.
+
+2. **Function Invocation**: When a function is called independently, `this` refers to the global object (e.g., `window` in a browser or `global` in Node.js), unless the function is defined using an arrow function.
+
+3. **Arrow Functions**: Arrow functions do not have their own `this` value. Instead, they inherit the `this` value from the enclosing scope.
+
+4. **Event Handlers**: In event handlers, `this` refers to the DOM element that triggered the event.
+
+5. **Constructors**: When a function is used as a constructor (with the `new` keyword), `this` refers to the newly created object.
+
+### Controlling `this` with `call()`, `apply()`, and `bind()`
+
+To explicitly control the value of `this`, you can use the following methods:
+
+1. **`call()`**: Allows you to invoke a function with a specific `this` value and arguments passed individually.
+2. **`apply()`**: Similar to `call()`, but takes the arguments as an array.
+3. **`bind()`**: Creates a new function with a specific `this` value, which can be used later.
+
+These methods are useful when you need to borrow a method from one object and use it with another object, or when you want to maintain the correct `this` value in a callback function.
+
+### Conclusion
+
+Understanding the behavior of `this` in JavaScript is crucial for writing effective and maintainable code, especially when working with objects and functions. By being aware of the different contexts in which `this` can be used, and utilizing methods like `call()`, `apply()`, and `bind()`, you can ensure that your code behaves as expected.
+
 
