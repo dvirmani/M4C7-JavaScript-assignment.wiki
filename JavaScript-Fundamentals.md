@@ -1,12 +1,3 @@
-# Welcome to the JavaScript fundamentals wiki!
-<!-- toc -->
-- [What differentiates JavaScript from any other programming language?](#section-1)
-- [What are some JS data types?](#section-2)
-- [What are the three String functions in JS?](#section-3)
-- [What is a conditional?](#section-4)
-- [What is a ternary operator?](#section-5)
-- [What is the difference between a function declaration and a function expression?](#section-6)
-- [What is the "this" keyword in JS?](#section-7)
 ## What differentiates JavaScript from any other programming language? <a name="section-1"></a>
 JavaScript is a high-level, dynamic, and interpreted programming language that is primarily used for client-side scripting on the web. What sets it apart from other languages is its ability to run on both the client-side (in web browsers) and server-side (using technologies like Node.js). This unique feature makes JavaScript a versatile language for building a wide range of applications.
 ## What are some JS data types? <a name="section-2"></a>
